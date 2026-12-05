@@ -1,0 +1,134 @@
+[
+  {
+    "id": "first-graduate",
+    "slug": "first-graduate",
+    "name": "First Graduate Tuition Fee Concession",
+    "category": "Education",
+    "beneficiary": "Students",
+    "eligibility": [
+      "First graduate in family",
+      "Eligible professional course admission"
+    ],
+    "benefit": "Tuition fee concession for eligible students.",
+    "documents": [
+      "First Graduate Certificate",
+      "Aadhaar",
+      "Admission Documents"
+    ],
+    "keywords": [
+      "first graduate",
+      "college fee concession",
+      "tuition support"
+    ],
+    "officialPortal": {
+      "name": "Directorate of Technical Education — Engineering Schemes",
+      "url": "https://www.dte.tn.gov.in/schemes-engineering-students"
+    },
+    "lastVerified": "2026-06-02",
+    "priority": "high"
+  },
+  {
+    "id": "naan-mudhalvan",
+    "slug": "naan-mudhalvan",
+    "name": "Naan Mudhalvan",
+    "category": "Skill Development",
+    "beneficiary": "Students & Youth",
+    "eligibility": [
+      "Students",
+      "Young professionals"
+    ],
+    "benefit": "Career guidance, training and skill development opportunities.",
+    "documents": [],
+    "keywords": [
+      "career guidance",
+      "skills",
+      "placement preparation",
+      "training"
+    ],
+    "officialPortal": {
+      "name": "Naan Mudhalvan",
+      "url": "https://naanmudhalvan.tn.gov.in"
+    },
+    "lastVerified": "2026-06-02",
+    "priority": "high"
+  },
+  {
+    "id": "tamil-pudhalvan",
+    "slug": "tamil-pudhalvan",
+    "name": "Tamil Pudhalvan",
+    "category": "Education",
+    "beneficiary": "Male Students",
+    "eligibility": [
+      "Eligible government school students pursuing higher education"
+    ],
+    "benefit": "Financial assistance for continuing higher education.",
+    "documents": [
+      "Educational Records",
+      "Aadhaar"
+    ],
+    "keywords": [
+      "student assistance",
+      "higher education",
+      "male students"
+    ],
+    "officialPortal": {
+      "name": "Tamil Pudhalvan",
+      "url": "https://www.tnsocialwelfare.tn.gov.in"
+    },
+    "lastVerified": "2026-06-02",
+    "priority": "high"
+  },
+  {
+    "id": "pudhumai-penn",
+    "slug": "pudhumai-penn",
+    "name": "Pudhumai Penn",
+    "category": "Education",
+    "beneficiary": "Female Students",
+    "eligibility": [
+      "Eligible government school girls pursuing higher education"
+    ],
+    "benefit": "Monthly financial support for higher education.",
+    "documents": [
+      "Educational Records",
+      "Aadhaar"
+    ],
+    "keywords": [
+      "female students",
+      "college assistance",
+      "higher education"
+    ],
+    "officialPortal": {
+      "name": "Pudhumai Penn",
+      "url": "https://penkalvi.tn.gov.in"
+    },
+    "lastVerified": "2026-06-02",
+    "priority": "high"
+  },
+  {
+    "id": "pm-kisan",
+    "slug": "pm-kisan",
+    "name": "PM-KISAN",
+    "category": "Agriculture",
+    "beneficiary": "Farmers",
+    "eligibility": [
+      "Eligible farmer families"
+    ],
+    "benefit": "Direct income support to eligible farmers.",
+    "documents": [
+      "Aadhaar",
+      "Bank Account Details",
+      "Land Records"
+    ],
+    "keywords": [
+      "farmer support",
+      "agriculture subsidy",
+      "income support"
+    ],
+    "officialPortal": {
+      "name": "PM-KISAN",
+      "url": "https://pmkisan.gov.in"
+    },
+    "lastVerified": "2026-06-02",
+    "priority": "high"
+  }
+]

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "going-to-college",
+    "slug": "going-to-college",
+    "title": "Going to College",
+    "description": "Documents and benefits commonly required when joining college.",
+    "services": [
+      "income-certificate",
+      "community-certificate"
+    ],
+    "schemes": [
+      "first-graduate",
+      "naan-mudhalvan",
+      "pudhumai-penn",
+      "tamil-pudhalvan"
+    ]
+  },
+  {
+    "id": "starting-first-job",
+    "slug": "starting-first-job",
+    "title": "Starting First Job",
+    "description": "Essential documents and programs for entering the workforce.",
+    "services": [
+      "aadhaar-services",
+      "pan-card-services"
+    ],
+    "schemes": [
+      "naan-mudhalvan"
+    ]
+  },
+  {
+    "id": "buying-property",
+    "slug": "buying-property",
+    "title": "Buying Property",
+    "description": "Verify ownership and land records before purchase.",
+    "services": [
+      "patta",
+      "chitta",
+      "encumbrance-certificate"
+    ],
+    "schemes": []
+  }
+]

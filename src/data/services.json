@@ -1,0 +1,189 @@
+[
+  {
+    "id": "income-certificate",
+    "slug": "income-certificate",
+    "name": "Income Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "routingType": "state",
+    "description": "Official proof of annual family income.",
+    "documents": [
+      "Aadhaar",
+      "Address Proof",
+      "Income Proof"
+    ],
+    "keywords": [
+      "income proof",
+      "family income"
+    ],
+    "officialPortal": {
+      "name": "TNeGA e-Sevai",
+      "url": "https://www.tnesevai.tn.gov.in"
+    },
+    "lastVerified": "2026-06-02",
+    "status": "verified"
+  },
+  {
+    "id": "community-certificate",
+    "slug": "community-certificate",
+    "name": "Community Certificate",
+    "category": "Certificates",
+    "department": "Revenue Department",
+    "routingType": "state",
+    "description": "Certificate identifying community category.",
+    "documents": [
+      "Aadhaar",
+      "Address Proof"
+    ],
+    "keywords": [
+      "caste certificate",
+      "community certificate"
+    ],
+    "officialPortal": {
+      "name": "TNeGA e-Sevai",
+      "url": "https://www.tnesevai.tn.gov.in"
+    },
+    "lastVerified": "2026-06-02",
+    "status": "verified"
+  },
+  {
+    "id": "property-tax",
+    "slug": "property-tax",
+    "name": "Property Tax",
+    "category": "Taxes",
+    "department": "Local Bodies",
+    "routingType": "localBody",
+    "description": "Pay property tax online.",
+    "documents": [
+      "Property Assessment Number"
+    ],
+    "keywords": [
+      "house tax",
+      "building tax"
+    ],
+    "officialPortal": {
+      "name": "TN Urban ePay",
+      "url": "https://tnurbanepay.tn.gov.in"
+    },
+    "lastVerified": "2026-06-02",
+    "status": "verified"
+  },
+  {
+    "id": "aadhaar-services",
+    "slug": "aadhaar-services",
+    "name": "Aadhaar Online Services",
+    "category": "Identity",
+    "department": "Unique Identification Authority of India",
+    "routingType": "national",
+    "description": "Find Aadhaar download, address and document update services through UIDAI. Available online options depend on the service you need.",
+    "documents": [],
+    "keywords": [
+      "aadhaar",
+      "aadhar",
+      "identity proof",
+      "address update",
+      "e-aadhaar"
+    ],
+    "officialPortal": {
+      "name": "UIDAI myAadhaar",
+      "url": "https://myaadhaar.uidai.gov.in/"
+    },
+    "lastVerified": "2026-12-04",
+    "status": "partial",
+    "sourceUrl": "https://www.uidai.gov.in/en/aadhaar-online-services"
+  },
+  {
+    "id": "pan-card-services",
+    "slug": "pan-card-services",
+    "name": "Instant e-PAN",
+    "category": "Identity",
+    "department": "Income Tax Department",
+    "routingType": "national",
+    "description": "Read the Income Tax Department’s guidance on getting an Instant e-PAN. This route is for eligible individuals who do not already have a PAN; check the official prerequisites before applying.",
+    "documents": [],
+    "keywords": [
+      "pan",
+      "pan card",
+      "e-pan",
+      "income tax",
+      "first job"
+    ],
+    "officialPortal": {
+      "name": "Income Tax Department — Instant e-PAN",
+      "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/instant-e-pan"
+    },
+    "lastVerified": "2026-12-04",
+    "status": "partial",
+    "sourceUrl": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/instant-e-pan"
+  },
+  {
+    "id": "patta",
+    "slug": "patta",
+    "name": "Patta Land Records",
+    "category": "Land Records",
+    "department": "Revenue and Disaster Management Department",
+    "routingType": "state",
+    "description": "View and verify Patta records using the Tamil Nadu land records portal. Choose the relevant record service and location on the official portal.",
+    "documents": [],
+    "keywords": [
+      "patta",
+      "land records",
+      "property records",
+      "buying property"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu Land Records e-Services",
+      "url": "https://eservices.tn.gov.in/"
+    },
+    "lastVerified": "2026-12-04",
+    "status": "partial",
+    "sourceUrl": "https://tenkasi.nic.in/service/e-services-land-records/"
+  },
+  {
+    "id": "chitta",
+    "slug": "chitta",
+    "name": "Chitta and Land Record Extracts",
+    "category": "Land Records",
+    "department": "Revenue and Disaster Management Department",
+    "routingType": "state",
+    "description": "Find Chitta, FMB and other available land record extracts through Tamil Nadu e-Services. Confirm which extract is relevant to your property on the official portal.",
+    "documents": [],
+    "keywords": [
+      "chitta",
+      "fmb",
+      "land extract",
+      "land records",
+      "buying property"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu Land Records e-Services",
+      "url": "https://eservices.tn.gov.in/"
+    },
+    "lastVerified": "2026-12-04",
+    "status": "partial",
+    "sourceUrl": "https://tenkasi.nic.in/service/e-services-land-records/"
+  },
+  {
+    "id": "encumbrance-certificate",
+    "slug": "encumbrance-certificate",
+    "name": "Encumbrance Certificate",
+    "category": "Land Records",
+    "department": "Registration Department",
+    "routingType": "state",
+    "description": "Find encumbrance certificate and download services listed by Tamil Nadu e-Sevai. Check the official service instructions for the available application routes.",
+    "documents": [],
+    "keywords": [
+      "encumbrance",
+      "ec",
+      "property certificate",
+      "buying property"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu e-Sevai Service Directory",
+      "url": "https://tnesevai.tn.gov.in/Pages/ServiceList.aspx"
+    },
+    "lastVerified": "2026-12-04",
+    "status": "partial",
+    "sourceUrl": "https://tnesevai.tn.gov.in/Pages/ServiceList.aspx"
+  }
+]

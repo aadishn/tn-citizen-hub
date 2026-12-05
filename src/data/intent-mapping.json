@@ -1,0 +1,42 @@
+[
+  {
+    "query": "caste",
+    "targetType": "service",
+    "targetId": "community-certificate"
+  },
+  {
+    "query": "caste certificate",
+    "targetType": "service",
+    "targetId": "community-certificate"
+  },
+  {
+    "query": "income proof",
+    "targetType": "service",
+    "targetId": "income-certificate"
+  },
+  {
+    "query": "house tax",
+    "targetType": "service",
+    "targetId": "property-tax"
+  },
+  {
+    "query": "building tax",
+    "targetType": "service",
+    "targetId": "property-tax"
+  },
+  {
+    "query": "college fees",
+    "targetType": "scheme",
+    "targetId": "first-graduate"
+  },
+  {
+    "query": "college fee concession",
+    "targetType": "scheme",
+    "targetId": "first-graduate"
+  },
+  {
+    "query": "skills training",
+    "targetType": "scheme",
+    "targetId": "naan-mudhalvan"
+  }
+]

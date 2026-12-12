@@ -157,6 +157,69 @@ export function validateContent(content) {
   unique(intentQueries, "intents.query");
   references(content.featuredServices, serviceIds, "featuredServices");
   references(content.featuredSchemes, schemeIds, "featuredSchemes");
+  if (Object.hasOwn(content, "translations")) errors.push(...validateTranslations(content.translations, content));
 
+  return errors;
+}
+
+/** Enforce translation coverage and prevent translations from replacing canonical policy metadata. */
+export function validateTranslations(translations, content) {
+  if (!isRecord(content)) return ["translations: canonical content must be an object"];
+  const errors = [];
+  const report = (path, message) => errors.push(`${path}: ${message}`);
+  function keys(value, expected, path) {
+    if (!isRecord(value)) {
+      report(path, "must be an object of translations");
+      return false;
+    }
+    for (const key of expected) {
+      if (!Object.hasOwn(value, key)) report(`${path}.${key}`, "missing translation");
+    }
+    for (const key of Object.keys(value)) {
+      if (!expected.includes(key)) report(`${path}.${key}`, "unknown translation key; keep IDs, URLs and review metadata in canonical content");
+    }
+    return true;
+  }
+  function text(value, path) {
+    if (!isText(value)) report(path, "must be a non-empty translated string");
+  }
+  function list(value, original, path, matchCount) {
+    if (!Array.isArray(value)) {
+      report(path, "must be an array of translated strings");
+      return;
+    }
+    value.forEach((item, index) => text(item, `${path}[${index}]`));
+    if (Array.isArray(original)) {
+      if (matchCount && value.length !== original.length) report(path, "must match the canonical list length; translate items in the same order");
+      if (!matchCount && original.length > 0 && value.length === 0) report(path, "must include translated search keywords");
+    }
+  }
+
+  if (!keys(translations, ["services", "schemes", "lifeEvents", "categories"], "translations")) return errors;
+  for (const [collection, textFields, listFields] of [
+    ["services", ["name", "description", "department"], ["documents", "keywords"]],
+    ["schemes", ["name", "benefit", "beneficiary"], ["eligibility", "documents", "keywords"]],
+    ["lifeEvents", ["title", "description"], []],
+  ]) {
+    const originals = Array.isArray(content[collection]) ? content[collection].filter(isRecord) : [];
+    const ids = originals.map((record) => record.id).filter(isText);
+    const dictionary = translations[collection];
+    if (!keys(dictionary, ids, `translations.${collection}`)) continue;
+    for (const original of originals) {
+      if (!Object.hasOwn(dictionary, original.id)) continue;
+      const translated = dictionary[original.id];
+      const path = `translations.${collection}.${original.id}`;
+      const hasPortal = collection !== "lifeEvents";
+      if (!keys(translated, [...textFields, ...listFields, ...(hasPortal ? ["officialPortal"] : [])], path)) continue;
+      for (const field of textFields) text(translated[field], `${path}.${field}`);
+      for (const field of listFields) list(translated[field], original[field], `${path}.${field}`, field !== "keywords");
+      if (hasPortal && keys(translated.officialPortal, ["name"], `${path}.officialPortal`)) text(translated.officialPortal.name, `${path}.officialPortal.name`);
+    }
+  }
+  const categories = [...new Set(["services", "schemes"].flatMap((collection) => Array.isArray(content[collection]) ? content[collection] : [])
+    .filter(isRecord).map((record) => record.category).filter(isText))];
+  if (keys(translations.categories, categories, "translations.categories")) {
+    for (const category of categories) text(translations.categories[category], `translations.categories.${category}`);
+  }
   return errors;
 }

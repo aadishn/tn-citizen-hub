@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { validateContent } from "../scripts/content-validation.mjs";
+import { validateContent, validateTranslations } from "../scripts/content-validation.mjs";
 
 function fixture() {
   return {
@@ -98,4 +98,63 @@ test("rejects category URL collisions, invalid enums, and empty guides", () => {
   assert.ok(errors.some((error) => error.includes("same category URL")));
   for (const field of ["status", "routingType", "priority"]) assert.ok(errors.some((error) => error.includes(`.${field}: must be one of:`)));
   assert.ok(errors.some((error) => error.includes("must link to at least one service or scheme")));
+});
+
+function translationFixture() {
+  return {
+    services: {
+      "income-certificate": { name: "வருமானச் சான்றிதழ்", description: "வருமானத்திற்கான சான்று.", department: "வருவாய்த் துறை", documents: ["முகவரிச் சான்று"], keywords: ["வருமானம்", "வருமானச் சான்று"], officialPortal: { name: "இ-சேவை" } },
+    },
+    schemes: {
+      "education-support": { name: "கல்வி உதவி", benefit: "தகுதியுள்ள மாணவர்களுக்கு உதவி.", beneficiary: "மாணவர்கள்", eligibility: [], documents: [], keywords: ["கல்லூரி"], officialPortal: { name: "தமிழ்நாடு" } },
+    },
+    lifeEvents: { college: { title: "கல்லூரியில் சேருதல்", description: "கல்லூரிக்குத் தயாராகுங்கள்." } },
+    categories: { Certificates: "சான்றிதழ்கள்", Education: "கல்வி" },
+  };
+}
+
+test("accepts complete translations with extra discovery keywords and unchanged canonical content", () => {
+  const data = fixture();
+  const before = structuredClone(data);
+  assert.deepEqual(validateTranslations(translationFixture(), data), []);
+  assert.deepEqual(validateContent({ ...data, translations: translationFixture() }), []);
+  assert.deepEqual(data, before);
+});
+
+test("rejects missing or stale translation IDs and categories", () => {
+  const translations = translationFixture();
+  delete translations.services["income-certificate"];
+  translations.lifeEvents.old = { title: "பழையது", description: "பழைய பதிவு" };
+  delete translations.categories.Education;
+  const errors = validateTranslations(translations, fixture());
+  assert.ok(errors.includes("translations.services.income-certificate: missing translation"));
+  assert.ok(errors.some((error) => error.startsWith("translations.lifeEvents.old: unknown translation key")));
+  assert.ok(errors.includes("translations.categories.Education: missing translation"));
+});
+
+test("requires translated field types and preserves policy-list completeness", () => {
+  const translations = translationFixture();
+  const service = translations.services["income-certificate"];
+  service.name = "";
+  service.documents = [];
+  service.keywords = [];
+  translations.schemes["education-support"].eligibility = "invalid";
+  const errors = validateTranslations(translations, fixture());
+  for (const field of ["name", "documents", "keywords"]) {
+    assert.ok(errors.some((error) => error.startsWith(`translations.services.income-certificate.${field}:`)), field);
+  }
+  assert.ok(errors.some((error) => error.startsWith("translations.schemes.education-support.eligibility: must be an array")));
+  assert.ok(validateTranslations(null, fixture()).includes("translations: must be an object of translations"));
+});
+
+test("prevents translated records from overriding URLs, review dates or policy metadata", () => {
+  const translations = translationFixture();
+  const service = translations.services["income-certificate"];
+  service.officialPortal.url = "https://different.example/";
+  service.lastVerified = "2026-12-05";
+  translations.schemes["education-support"].priority = "high";
+  const errors = validateTranslations(translations, fixture());
+  for (const path of ["translations.services.income-certificate.officialPortal.url", "translations.services.income-certificate.lastVerified", "translations.schemes.education-support.priority"]) {
+    assert.ok(errors.some((error) => error.startsWith(`${path}: unknown translation key`)), path);
+  }
 });

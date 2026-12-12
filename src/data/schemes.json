@@ -6,8 +6,9 @@
     "category": "Education",
     "beneficiary": "Students",
     "eligibility": [
-      "First graduate in family",
-      "Eligible professional course admission"
+      "First graduate in the family",
+      "Eligible engineering admission through counselling in a government, aided or self-financing engineering college, as covered by TNEA guidance",
+      "A brother or sister must not have already used the First Graduate Tuition Fee Concession for professional studies"
     ],
     "benefit": "Tuition fee concession for eligible students.",
     "documents": [
@@ -59,7 +60,7 @@
     "category": "Education",
     "beneficiary": "Male Students",
     "eligibility": [
-      "Eligible government school students pursuing higher education"
+      "Eligible students who studied continuously from Classes 6 to 12 in government schools or government-aided Tamil-medium schools and are pursuing higher education"
     ],
     "benefit": "Financial assistance for continuing higher education.",
     "documents": [
@@ -85,7 +86,7 @@
     "category": "Education",
     "beneficiary": "Female Students",
     "eligibility": [
-      "Eligible government school girls pursuing higher education"
+      "Eligible female students who studied continuously from Classes 6 to 12 in government schools or government-aided Tamil-medium schools and are pursuing higher education"
     ],
     "benefit": "Monthly financial support for higher education.",
     "documents": [

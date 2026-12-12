@@ -1,45 +1,21 @@
 import Link from "next/link";
+import { featuredSchemes } from "@/data/featured";
+import { type Locale, localizedHref, message } from "@/lib/i18n";
+import { getSchemes } from "@/lib/localized-content";
 
-import schemes from "@/data/schemes.json";
-
-const featuredIds = [
-  "first-graduate",
-  "naan-mudhalvan",
-  "pm-kisan",
-];
-
-export default function FeaturedSchemes() {
-  const featured = schemes.filter(
-    (scheme) =>
-      featuredIds.includes(scheme.id)
-  );
-
+export default function FeaturedSchemes({ locale = "en" }: { locale?: Locale }) {
+  const featured = getSchemes(locale).filter((item) => featuredSchemes.includes(item.id));
   return (
-    <section className="max-w-6xl mx-auto px-6 pb-16">
+    <section className="mx-auto max-w-6xl px-6 pb-16">
       <div className="mb-8">
-        <h2 className="text-3xl font-bold tracking-tight">
-          Popular Schemes
-        </h2>
-
-        <p className="mt-2 text-slate-600">
-          Government benefits people often miss.
-        </p>
+        <h2 className="text-3xl font-bold tracking-tight">{message(locale, "Popular Schemes", "முக்கிய திட்டங்கள்")}</h2>
+        <p className="mt-2 text-slate-600">{message(locale, "Explore government schemes and benefits.", "அரசுத் திட்டங்கள் மற்றும் பயன்களை அறியுங்கள்.")}</p>
       </div>
-
-      <div className="grid md:grid-cols-3 gap-6">
-        {featured.map((scheme) => (
-          <Link
-            key={scheme.id}
-            href={`/schemes/${scheme.slug}`}
-            className="bg-white border border-slate-200 rounded-2xl p-5 hover:shadow-lg transition"
-          >
-            <h3 className="font-semibold">
-              {scheme.name}
-            </h3>
-
-            <p className="mt-2 text-sm text-slate-600">
-              {scheme.benefit}
-            </p>
+      <div className="grid gap-6 md:grid-cols-3">
+        {featured.map((item) => (
+          <Link key={item.id} href={localizedHref(locale, `/schemes/${item.slug}`)} className="rounded-2xl border border-slate-200 bg-white p-5 transition hover:shadow-lg">
+            <h3 className="font-semibold">{item.name}</h3>
+            <p className="mt-2 text-base leading-relaxed text-slate-600">{item.benefit}</p>
           </Link>
         ))}
       </div>

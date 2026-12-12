@@ -6,15 +6,15 @@ async function readData(name) {
 }
 
 try {
-  const [services, schemes, lifeEvents, intents, featured] = await Promise.all([
-    readData("services"), readData("schemes"), readData("life-events"), readData("intent-mapping"), readData("featured"),
+  const [services, schemes, lifeEvents, intents, featured, translations] = await Promise.all([
+    readData("services"), readData("schemes"), readData("life-events"), readData("intent-mapping"), readData("featured"), readData("translations/ta"),
   ]);
-  const errors = validateContent({ services, schemes, lifeEvents, intents, ...featured });
+  const errors = validateContent({ services, schemes, lifeEvents, intents, ...featured, translations });
   if (errors.length) {
     console.error(`Content validation failed (${errors.length} issues):\n${errors.map((error) => `- ${error}`).join("\n")}`);
     process.exitCode = 1;
   } else {
-    console.log(`Content valid: ${services.length} services, ${schemes.length} schemes, ${lifeEvents.length} life events.`);
+    console.log(`Content and Tamil translations valid: ${services.length} services, ${schemes.length} schemes, ${lifeEvents.length} life events.`);
   }
 } catch (error) {
   console.error(`Unable to validate content: ${error.message}`);

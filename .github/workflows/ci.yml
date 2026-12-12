@@ -30,3 +30,13 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npm run build
+      - name: Verify bilingual production routes
+        shell: bash
+        run: |
+          npm start -- --hostname 127.0.0.1 --port 3100 >"$RUNNER_TEMP/tn-citizen-server.log" 2>&1 &
+          tn_server_pid=$!
+          trap 'kill "$tn_server_pid" 2>/dev/null || true' EXIT
+          if ! npm run test:routes; then
+            cat "$RUNNER_TEMP/tn-citizen-server.log"
+            exit 1
+          fi

@@ -9,7 +9,7 @@ interface SearchDocument extends SearchResult {
 interface SearchCatalog {
   services: { id: string; slug: string; name: string; description: string; category: string; keywords: string[] }[];
   schemes: { id: string; slug: string; name: string; benefit: string; category: string; keywords: string[]; beneficiary: string }[];
-  lifeEvents: { id: string; slug: string; title: string; description: string }[];
+  lifeEvents: { id: string; slug: string; title: string; description: string; keywords?: string[] }[];
   intents: { query: string; targetType: string; targetId: string }[];
 }
 
@@ -29,7 +29,7 @@ export function createSearch({ services, schemes, lifeEvents, intents }: SearchC
     })),
     ...lifeEvents.map((item) => ({
       id: item.id, slug: item.slug, name: item.title, description: item.description,
-      type: "life-event" as const, category: "Life Events", keywords: [],
+      type: "life-event" as const, category: "Life Events", keywords: item.keywords ?? [],
     })),
   ];
 
@@ -80,7 +80,7 @@ export function createSearch({ services, schemes, lifeEvents, intents }: SearchC
   };
 }
 
-export function getSearchResultHref(result: Pick<SearchResult, "type" | "slug">): string {
+export function getSearchResultHref(result: Pick<SearchResult, "type" | "slug">, locale: "en" | "ta" = "en"): string {
   const base = { service: "services", scheme: "schemes", "life-event": "life-events" }[result.type];
-  return `/${base}/${result.slug}`;
+  return `${locale === "ta" ? "/ta" : ""}/${base}/${result.slug}`;
 }

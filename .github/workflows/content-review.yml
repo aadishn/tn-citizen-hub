@@ -1,0 +1,47 @@
+name: Editorial content review
+
+on:
+  schedule:
+    - cron: "20 3 1 * *"
+  workflow_dispatch:
+    inputs:
+      check_links:
+        description: Check HTTP responses from source and portal URLs
+        type: boolean
+        default: true
+      max_age_days:
+        description: Editorial review interval in days
+        type: number
+        default: 90
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: editorial-content-review
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: npm run validate:content
+      - name: Build read-only editorial queue
+        env:
+          CHECK_LINKS: ${{ github.event_name == 'schedule' || inputs.check_links }}
+          MAX_AGE_DAYS: ${{ github.event_name == 'schedule' && '90' || inputs.max_age_days }}
+        shell: bash
+        run: |
+          args=(--max-age-days "$MAX_AGE_DAYS")
+          if [ "$CHECK_LINKS" = "true" ]; then
+            args+=(--check-links)
+          fi
+          npm run review:content -- "${args[@]}"

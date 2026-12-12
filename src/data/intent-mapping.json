@@ -38,5 +38,50 @@
     "query": "skills training",
     "targetType": "scheme",
     "targetId": "naan-mudhalvan"
+  },
+  {
+    "query": "வருமானச் சான்றிதழ்",
+    "targetType": "service",
+    "targetId": "income-certificate"
+  },
+  {
+    "query": "வருமான சான்றிதழ்",
+    "targetType": "service",
+    "targetId": "income-certificate"
+  },
+  {
+    "query": "சாதிச் சான்றிதழ்",
+    "targetType": "service",
+    "targetId": "community-certificate"
+  },
+  {
+    "query": "சாதி சான்றிதழ்",
+    "targetType": "service",
+    "targetId": "community-certificate"
+  },
+  {
+    "query": "வீட்டு வரி",
+    "targetType": "service",
+    "targetId": "property-tax"
+  },
+  {
+    "query": "வீட்டுவரி",
+    "targetType": "service",
+    "targetId": "property-tax"
+  },
+  {
+    "query": "கல்லூரி கட்டணம்",
+    "targetType": "scheme",
+    "targetId": "first-graduate"
+  },
+  {
+    "query": "முதல் பட்டதாரி",
+    "targetType": "scheme",
+    "targetId": "first-graduate"
+  },
+  {
+    "query": "திறன் பயிற்சி",
+    "targetType": "scheme",
+    "targetId": "naan-mudhalvan"
   }
 ]

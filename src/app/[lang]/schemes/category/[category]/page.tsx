@@ -1,0 +1,38 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import SchemeCard from "@/components/SchemeCard";
+import { slugifyCategory } from "@/lib/categories";
+import { localizedHref, message } from "@/lib/i18n";
+import { getSchemes, getCategoryLabel, requireLocale } from "@/lib/localized-content";
+
+type PageProps = { params: Promise<{ lang: string; category: string }> };
+
+export function generateStaticParams() {
+  return [...new Set(getSchemes("en").map((item) => slugifyCategory(item.category)))].map((category) => ({ category }));
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { lang, category } = await params;
+  const locale = requireLocale(lang);
+  const item = getSchemes(locale).find((entry) => slugifyCategory(entry.category) === category);
+  if (!item) notFound();
+  return { title: getCategoryLabel(locale, item.category) };
+}
+
+export default async function SchemeCategoryPage({ params }: PageProps) {
+  const { lang, category } = await params;
+  const locale = requireLocale(lang);
+  const items = getSchemes(locale).filter((item) => slugifyCategory(item.category) === category);
+  if (items.length === 0) notFound();
+  return (
+    <main className="mx-auto max-w-6xl px-6 py-12">
+      <Link href={localizedHref(locale, "/schemes/categories")} className="mb-6 inline-flex min-h-11 items-center text-sm text-blue-700 underline underline-offset-4">{message(locale, "All categories", "அனைத்து வகைகளும்")}</Link>
+      <h1 className="text-4xl font-bold tracking-tight">{getCategoryLabel(locale, items[0].category)}</h1>
+      <p className="mt-3 text-slate-600">{message(locale, `${items.length} schemes`, `${items.length} திட்டங்கள்`)}</p>
+      <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {items.map((item) => <SchemeCard key={item.id} scheme={item} locale={locale} />)}
+      </div>
+    </main>
+  );
+}

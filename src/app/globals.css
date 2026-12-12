@@ -26,12 +26,12 @@ html {
 }
 
 #main-content {
-  scroll-margin-top: 12rem;
+  scroll-margin-top: 1rem;
 }
 
-@media (min-width: 640px) {
+@media (min-width: 1024px) {
   #main-content {
-    scroll-margin-top: 7rem;
+    scroll-margin-top: 10rem;
   }
 }
 
@@ -96,4 +96,15 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
   background: #64748b;
+}
+
+html[lang="ta"] body {
+  font-family: "Noto Sans Tamil", "Tamil MN", "Nirmala UI", sans-serif;
+  line-height: 1.75;
+}
+
+html[lang="ta"] h1,
+html[lang="ta"] h2,
+html[lang="ta"] h3 {
+  line-height: 1.5;
 }

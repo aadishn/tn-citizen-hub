@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CategoryPhoto from "@/components/CategoryPhoto";
 import { notFound } from "next/navigation";
 import ServiceCard from "@/components/ServiceCard";
 import { slugifyCategory } from "@/lib/categories";
@@ -28,8 +29,13 @@ export default async function ServiceCategoryPage({ params }: PageProps) {
   return (
     <main className="mx-auto max-w-6xl px-6 py-12">
       <Link href={localizedHref(locale, "/services/categories")} className="mb-6 inline-flex min-h-11 items-center text-sm text-civic-700 underline underline-offset-4">{message(locale, "All categories", "அனைத்து வகைகளும்")}</Link>
-      <h1 className="text-4xl font-bold tracking-tight">{getCategoryLabel(locale, items[0].category)}</h1>
-      <p className="mt-3 text-slate-600">{message(locale, `${items.length} services`, `${items.length} சேவைகள்`)}</p>
+      <div className="flex flex-wrap items-center gap-x-12 gap-y-5">
+        <div className="min-w-0 flex-[1_1_20rem]">
+          <h1 className="text-4xl font-bold tracking-tight">{getCategoryLabel(locale, items[0].category)}</h1>
+          <p className="mt-3 text-slate-600">{message(locale, `${items.length} services`, `${items.length} சேவைகள்`)}</p>
+        </div>
+        <CategoryPhoto category={category} locale={locale} />
+      </div>
       <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {items.map((item) => <ServiceCard key={item.id} service={item} locale={locale} />)}
       </div>

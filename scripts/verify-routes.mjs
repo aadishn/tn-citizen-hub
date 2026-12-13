@@ -29,6 +29,11 @@ for (const lang of ["en", "ta"]) {
     assert.equal(response.status, 200, `${localized} must render directly without a redirect`);
     const html = await response.text();
     assert.match(html, new RegExp(`<html[^>]*lang="${lang}"`), `${localized} must declare its content language`);
+    if (/^\/(services|schemes)\/categor(?:y\/|ies$)/.test(path)) {
+      const photoPaths = new Set([...html.matchAll(/(?:%2F|\/)images(?:%2F|\/)categories(?:%2F|\/)([a-z-]+\.jpg)/g)].map((match) => match[1]));
+      const expected = path.endsWith("/categories") ? categories(path.startsWith("/services/") ? services : schemes).length : 1;
+      assert.equal(photoPaths.size, expected, `${localized} must render a distinct photo for every category shown`);
+    }
     if (path === "/services/income-certificate") assert.ok(html.includes(lang === "ta" ? "வருமானச் சான்றிதழ்" : "Income Certificate"));
     checked++;
   }

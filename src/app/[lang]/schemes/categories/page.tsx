@@ -19,9 +19,9 @@ export default async function SchemeCategoriesPage({ params }: PageProps) {
     <main className="mx-auto max-w-6xl px-6 py-12">
       <h1 className="text-4xl font-bold tracking-tight">{message(locale, "Scheme Categories", "திட்ட வகைகள்")}</h1>
       <p className="mt-3 text-slate-600">{message(locale, "Choose a category to explore the directory.", "வழிகாட்டியில் தேட ஒரு வகையைத் தேர்ந்தெடுங்கள்.")}</p>
-      <div className="mt-8 grid gap-6 md:grid-cols-3">
+      <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {Array.from(categoryMap.entries()).map(([category, count]) => (
-          <CategoryCard key={category} name={getCategoryLabel(locale, category)} count={count} locale={locale} href={localizedHref(locale, `/schemes/category/${slugifyCategory(category)}`)} />
+          <CategoryCard key={category} category={slugifyCategory(category)} name={getCategoryLabel(locale, category)} count={count} locale={locale} href={localizedHref(locale, `/schemes/category/${slugifyCategory(category)}`)} />
         ))}
       </div>
     </main>

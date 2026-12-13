@@ -1,0 +1,1 @@
+[Building of Chennai Egmore Museum](https://commons.wikimedia.org/wiki/File:Building_of_Chennai_Egmore_Museum.jpg) by Thamizhpparithi Maari, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The distributed version is resized and recompressed, and the homepage crops the display.

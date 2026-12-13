@@ -27,7 +27,7 @@ export default async function ServiceCategoryPage({ params }: PageProps) {
   if (items.length === 0) notFound();
   return (
     <main className="mx-auto max-w-6xl px-6 py-12">
-      <Link href={localizedHref(locale, "/services/categories")} className="mb-6 inline-flex min-h-11 items-center text-sm text-blue-700 underline underline-offset-4">{message(locale, "All categories", "அனைத்து வகைகளும்")}</Link>
+      <Link href={localizedHref(locale, "/services/categories")} className="mb-6 inline-flex min-h-11 items-center text-sm text-civic-700 underline underline-offset-4">{message(locale, "All categories", "அனைத்து வகைகளும்")}</Link>
       <h1 className="text-4xl font-bold tracking-tight">{getCategoryLabel(locale, items[0].category)}</h1>
       <p className="mt-3 text-slate-600">{message(locale, `${items.length} services`, `${items.length} சேவைகள்`)}</p>
       <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

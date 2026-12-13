@@ -24,7 +24,7 @@ export default async function LifeEventDetailPage({ params }: PageProps) {
   const relatedServices = event.services.flatMap((id) => services.filter((item) => item.id === id));
   const relatedSchemes = event.schemes.flatMap((id) => schemes.filter((item) => item.id === id));
   return (
-    <main className="mx-auto max-w-6xl px-6 py-12">
+    <main className="ledger-guide mx-auto max-w-6xl px-6 py-12">
       <nav aria-label={message(locale, "Breadcrumb", "பக்க வழித்தடம்")} className="mb-8 text-sm text-slate-600">
         <ol className="flex flex-wrap gap-2">
           <li><Link href={localizedHref(locale, "/life-events")} className="underline underline-offset-4">{message(locale, "Life events", "வாழ்க்கை நிகழ்வுகள்")}</Link></li>
@@ -37,7 +37,7 @@ export default async function LifeEventDetailPage({ params }: PageProps) {
         <h2 id="services-heading" className="mb-5 text-2xl font-semibold tracking-tight">{message(locale, "Services to explore", "தொடர்புடைய சேவைகள்")}</h2>
         {relatedServices.length > 0 ? <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {relatedServices.map((service) => <ServiceCard key={service.id} service={service} locale={locale} />)}
-        </div> : <p className="text-slate-600">{message(locale, "No services are listed for this event yet.", "இந்த நிகழ்விற்கான சேவைகள் இன்னும் பட்டியலிடப்படவில்லை.")} <Link href={localizedHref(locale, "/services")} className="text-blue-700 underline">{message(locale, "Browse all services", "அனைத்துச் சேவைகளையும் காண்க")}</Link>.</p>}
+        </div> : <p className="text-slate-600">{message(locale, "No services are listed for this event yet.", "இந்த நிகழ்விற்கான சேவைகள் இன்னும் பட்டியலிடப்படவில்லை.")} <Link href={localizedHref(locale, "/services")} className="text-civic-700 underline">{message(locale, "Browse all services", "அனைத்துச் சேவைகளையும் காண்க")}</Link>.</p>}
       </section>
       {relatedSchemes.length > 0 ? <section aria-labelledby="schemes-heading" className="mt-12">
         <h2 id="schemes-heading" className="mb-5 text-2xl font-semibold tracking-tight">{message(locale, "Schemes to explore", "தொடர்புடைய திட்டங்கள்")}</h2>

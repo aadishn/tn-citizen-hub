@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function LifeEventsPage({ params }: PageProps) {
   const locale = requireLocale((await params).lang);
   return (
-    <main className="mx-auto max-w-6xl px-6 py-12">
+    <main className="ledger-guide mx-auto max-w-6xl px-6 py-12">
       <div className="mb-10">
         <h1 className="text-4xl font-bold tracking-tight md:text-5xl">{message(locale, "Life Events", "வாழ்க்கை நிகழ்வுகள்")}</h1>
         <p className="mt-3 text-lg leading-relaxed text-slate-600">{message(locale, "Find services and benefits based on your situation rather than navigating government departments.", "அரசுத் துறைகளைத் தேடுவதற்குப் பதிலாக உங்கள் வாழ்க்கைச் சூழ்நிலைக்கு ஏற்ற சேவைகள் மற்றும் பயன்களைக் கண்டறியுங்கள்.")}</p>

@@ -37,7 +37,7 @@ export default async function SearchPage({ searchParams, params: routeParams }: 
   return (
     <main className="mx-auto max-w-6xl px-6 py-12">
       <nav aria-label={message(locale, "Breadcrumb", "பக்க வழித்தடம்")} className="mb-6 text-sm text-slate-600">
-        <Link href={localizedHref(locale, "/")} className="hover:text-blue-700">{message(locale, "Home", "முகப்பு")}</Link>
+        <Link href={localizedHref(locale, "/")} className="hover:text-civic-700">{message(locale, "Home", "முகப்பு")}</Link>
         <span className="mx-2" aria-hidden="true">/</span>
         <span aria-current="page">{message(locale, "Search", "தேடல்")}</span>
       </nav>
@@ -54,7 +54,7 @@ export default async function SearchPage({ searchParams, params: routeParams }: 
               if (filter.value !== "all") search.set("type", filter.value);
               return (
                 <Link key={filter.value} href={localizedHref(locale, `/search?${search}`)} aria-current={type === filter.value ? "page" : undefined}
-                  className={`rounded-full border px-4 py-3 text-sm font-medium ${type === filter.value ? "border-blue-700 bg-blue-700 text-white" : "border-slate-300 bg-white text-slate-700 hover:bg-blue-50"}`}>
+                  className={`rounded-full border px-4 py-3 text-sm font-medium ${type === filter.value ? "border-civic-700 bg-civic-700 text-white" : "border-slate-300 bg-white text-slate-700 hover:bg-civic-50"}`}>
                   {message(locale, filter.en, filter.ta)} ({count})
                 </Link>
               );
@@ -76,8 +76,8 @@ export default async function SearchPage({ searchParams, params: routeParams }: 
                 <h2 className="text-xl font-semibold">{message(locale, "No matching results", "பொருத்தமான முடிவுகள் இல்லை")}</h2>
                 <p className="mt-3 text-slate-600">{message(locale, "Try a shorter phrase such as income proof or college fees, or choose a different filter. This directory covers a small selection of services and schemes.", "வருமானச் சான்றிதழ் அல்லது கல்லூரி கட்டணம் போன்ற சொற்களைப் பயன்படுத்தவும், அல்லது வேறு வடிகட்டியைத் தேர்ந்தெடுக்கவும். இந்த வழிகாட்டியில் சில சேவைகளும் திட்டங்களுமே உள்ளன.")}</p>
                 <div className="mt-6 flex flex-wrap gap-4">
-                  <Link href={localizedHref(locale, "/services/categories")} className="font-medium text-blue-700 underline">{message(locale, "Browse service categories", "சேவை வகைகளைக் காண்க")}</Link>
-                  <Link href={localizedHref(locale, "/schemes/categories")} className="font-medium text-blue-700 underline">{message(locale, "Browse scheme categories", "திட்ட வகைகளைக் காண்க")}</Link>
+                  <Link href={localizedHref(locale, "/services/categories")} className="font-medium text-civic-700 underline">{message(locale, "Browse service categories", "சேவை வகைகளைக் காண்க")}</Link>
+                  <Link href={localizedHref(locale, "/schemes/categories")} className="font-medium text-civic-700 underline">{message(locale, "Browse scheme categories", "திட்ட வகைகளைக் காண்க")}</Link>
                 </div>
               </div>
             )}
@@ -89,7 +89,7 @@ export default async function SearchPage({ searchParams, params: routeParams }: 
           <p className="mt-2 text-slate-600">{message(locale, "Search by a document, a benefit, or a life event. Try:", "ஆவணம், பயன் அல்லது வாழ்க்கை நிகழ்வின் அடிப்படையில் தேடுங்கள். எடுத்துக்காட்டுகள்:")}</p>
           <div className="mt-4 flex flex-wrap gap-3">
             {(locale === "ta" ? ["வருமானச் சான்றிதழ்", "கல்லூரி கட்டணம்", "வீட்டு வரி", "கல்லூரியில் சேருதல்"] : ["income proof", "college fees", "house tax", "going to college"]).map((example) => (
-              <Link key={example} href={localizedHref(locale, `/search?${new URLSearchParams({ q: example })}`)} className="rounded-lg border border-blue-200 px-4 py-3 text-blue-800 hover:bg-blue-50">{example}</Link>
+              <Link key={example} href={localizedHref(locale, `/search?${new URLSearchParams({ q: example })}`)} className="rounded-lg border border-civic-200 px-4 py-3 text-civic-800 hover:bg-civic-50">{example}</Link>
             ))}
           </div>
         </section>

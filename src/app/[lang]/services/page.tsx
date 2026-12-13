@@ -21,7 +21,7 @@ export default async function ServicesPage({ params }: PageProps) {
           <h1 className="text-4xl font-bold tracking-tight">{message(locale, "Services", "சேவைகள்")}</h1>
           <p className="mt-3 max-w-2xl leading-relaxed text-slate-600">{message(locale, `Explore ${services.length} services, prepare your documents and continue to the relevant official portal.`, `${services.length} சேவைகளை அறிந்து, தேவையான ஆவணங்களைத் தயார் செய்து, தொடர்புடைய அதிகாரப்பூர்வ இணையதளத்தை அணுகுங்கள்.`)}</p>
         </div>
-        <Link href={localizedHref(locale, "/services/categories")} className="flex min-h-11 w-fit shrink-0 items-center rounded-xl border border-blue-200 bg-white px-4 py-3 text-sm font-medium text-blue-700 transition-colors hover:bg-blue-50">{message(locale, "Browse by category", "வகை வாரியாகக் காண்க")}</Link>
+        <Link href={localizedHref(locale, "/services/categories")} className="flex min-h-11 w-fit shrink-0 items-center rounded-xl border border-civic-200 bg-white px-4 py-3 text-sm font-medium text-civic-700 transition-colors hover:bg-civic-50">{message(locale, "Browse by category", "வகை வாரியாகக் காண்க")}</Link>
       </div>
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {services.map((item) => <ServiceCard key={item.id} service={item} locale={locale} />)}

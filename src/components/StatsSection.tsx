@@ -17,7 +17,7 @@ export default function StatsSection({ locale = "en" }: { locale?: Locale }) {
         {stats.map((stat) => (
           <div key={stat.label} className="flex flex-col text-center">
             <dt className="order-2 mt-2 text-slate-600">{stat.label}</dt>
-            <dd className="text-3xl font-bold text-blue-600">{stat.value}</dd>
+            <dd className="text-3xl font-bold text-civic-600">{stat.value}</dd>
           </div>
         ))}
       </dl>

@@ -11,7 +11,7 @@ export default function Footer({ locale = "en" }: { locale?: Locale }) {
             {message(locale, "An independent directory of government services and benefits, unaffiliated with the Government of Tamil Nadu. Confirm current eligibility, documents and application steps on the official portal linked in each guide.", "இது அரசுச் சேவைகள் மற்றும் பயன்களுக்கான சுயாதீன வழிகாட்டி; தமிழ்நாடு அரசுடன் தொடர்புடையது அல்ல. தற்போதைய தகுதி, ஆவணங்கள் மற்றும் விண்ணப்பிக்கும் வழிமுறைகளை ஒவ்வொரு வழிகாட்டியிலும் இணைக்கப்பட்டுள்ள அதிகாரப்பூர்வ இணையதளத்தில் உறுதிசெய்யவும்.")}
           </p>
         </div>
-        <nav aria-label={message(locale, "Footer navigation", "அடிக்குறிப்பு வழிசெலுத்தல்")} className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-blue-700 md:shrink-0 md:flex-col md:gap-1">
+        <nav aria-label={message(locale, "Footer navigation", "அடிக்குறிப்பு வழிசெலுத்தல்")} className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-civic-700 md:shrink-0 md:flex-col md:gap-1">
           <Link href={localizedHref(locale, "/services/categories")} className="flex min-h-11 items-center hover:underline">{message(locale, "Service categories", "சேவை வகைகள்")}</Link>
           <Link href={localizedHref(locale, "/schemes/categories")} className="flex min-h-11 items-center hover:underline">{message(locale, "Scheme categories", "திட்ட வகைகள்")}</Link>
           <Link href={localizedHref(locale, "/search")} className="flex min-h-11 items-center hover:underline">{message(locale, "Search the directory", "வழிகாட்டியில் தேடுக")}</Link>

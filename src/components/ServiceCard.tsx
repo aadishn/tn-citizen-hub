@@ -12,13 +12,13 @@ export default function ServiceCard({ service, locale = "en" }: { service: Servi
     deprecated: message(locale, "Discontinued entry", "நிறுத்தப்பட்ட பதிவு"),
   };
   return (
-    <Link href={localizedHref(locale, `/services/${service.slug}`)} className="block h-full rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-blue-300 hover:shadow-md">
+    <Link href={localizedHref(locale, `/services/${service.slug}`)} className="block h-full rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-civic-300 hover:shadow-md">
       <div className="space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
-          <FileText size={24} className="text-blue-600" aria-hidden="true" />
+          <FileText size={24} className="text-civic-600" aria-hidden="true" />
           <span className="text-sm font-medium text-slate-600">{statusLabels[service.status]}</span>
         </div>
-        <span className="inline-flex rounded-full bg-blue-100 px-3 py-1 text-sm text-blue-800">{getCategoryLabel(locale, service.category)}</span>
+        <span className="inline-flex rounded-full bg-civic-100 px-3 py-1 text-sm text-civic-800">{getCategoryLabel(locale, service.category)}</span>
         <h2 className="text-lg font-semibold tracking-tight">{service.name}</h2>
         <p className="text-base leading-relaxed text-slate-600">{service.description}</p>
         <p className="text-sm text-slate-500">{getRoutingLabel(service.routingType, locale)}</p>

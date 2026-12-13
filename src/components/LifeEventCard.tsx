@@ -10,7 +10,7 @@ export default function LifeEventCard({ lifeEvent, locale = "en" }: Props) {
     <Link href={localizedHref(locale, `/life-events/${lifeEvent.slug}`)} className="block rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-1 hover:shadow-lg">
       <div className="space-y-4">
         <div className="flex items-center justify-between gap-3">
-          <Compass size={24} className="shrink-0 text-purple-600" aria-hidden="true" />
+          <Compass size={24} className="shrink-0 text-amber-600" aria-hidden="true" />
           <span className="text-sm text-slate-500">{message(locale, "Life Event", "வாழ்க்கை நிகழ்வு")}</span>
         </div>
         <h2 className="text-lg font-semibold tracking-tight">{lifeEvent.title}</h2>

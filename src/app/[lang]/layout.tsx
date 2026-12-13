@@ -1,10 +1,15 @@
 import type { Metadata } from "next";
-import { GeistSans } from "geist/font/sans";
+import { Manrope, Noto_Sans_Tamil, Noto_Serif_Tamil, Source_Serif_4 } from "next/font/google";
 import "../globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { locales, message } from "@/lib/i18n";
 import { requireLocale } from "@/lib/localized-content";
+
+const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
+const tamilSans = Noto_Sans_Tamil({ subsets: ["tamil"], variable: "--font-tamil-sans", display: "swap" });
+const sourceSerif = Source_Serif_4({ subsets: ["latin"], variable: "--font-source-serif", display: "swap", preload: false });
+const tamilSerif = Noto_Serif_Tamil({ subsets: ["tamil"], variable: "--font-tamil-serif", display: "swap", preload: false });
 
 type LayoutProps = { children: React.ReactNode; params: Promise<{ lang: string }> };
 
@@ -26,9 +31,9 @@ export async function generateMetadata({ params }: LayoutProps): Promise<Metadat
 export default async function RootLayout({ children, params }: LayoutProps) {
   const locale = requireLocale((await params).lang);
   return (
-    <html lang={locale}>
-      <body className={`${GeistSans.className} flex min-h-screen flex-col bg-slate-50 text-slate-900 antialiased`}>
-        <a href="#main-content" className="skip-link fixed left-4 top-4 z-[100] rounded-lg bg-blue-700 px-4 py-3 font-medium text-white">
+    <html lang={locale} className={`${manrope.variable} ${tamilSans.variable} ${sourceSerif.variable} ${tamilSerif.variable}`}>
+      <body className="flex min-h-screen flex-col antialiased">
+        <a href="#main-content" className="skip-link fixed left-4 top-4 z-[100] rounded-lg bg-gold px-4 py-3 font-bold text-civic-950">
           {message(locale, "Skip to main content", "முதன்மை உள்ளடக்கத்திற்குச் செல்க")}
         </a>
         <Navbar locale={locale} />

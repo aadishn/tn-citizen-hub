@@ -21,7 +21,7 @@ export default function Navbar({ locale }: { locale: Locale }) {
   return (
     <header className="z-50 border-b-3 border-gold bg-civic-900 text-white lg:sticky lg:top-0">
       <div className="mx-auto flex max-w-6xl flex-col gap-3 px-6 py-3 lg:flex-row lg:items-center lg:justify-between lg:gap-6">
-        <Link href={localizedHref(locale, "/")} className="flex min-h-11 max-w-full items-center gap-2 text-lg font-bold leading-relaxed text-civic-700 sm:text-xl">
+        <Link href={localizedHref(locale, "/")} className="flex min-h-11 max-w-full items-center gap-2 text-lg font-bold leading-relaxed text-white sm:text-xl">
           <Landmark size={24} aria-hidden="true" className="shrink-0 text-gold" />
           <span>{message(locale, "TN Citizen Hub", "தமிழ்நாடு குடிமக்கள் வழிகாட்டி")}</span>
         </Link>
@@ -32,13 +32,13 @@ export default function Navbar({ locale }: { locale: Locale }) {
               const isCurrentSection = isCurrentPage || canonicalPath.startsWith(`${href}/`);
               return (
                 <Link key={href} href={localizedHref(locale, href)} aria-current={isCurrentPage ? "page" : isCurrentSection ? "location" : undefined}
-                  className={`flex min-h-11 items-center rounded-lg px-3 transition-colors ${isCurrentSection ? "bg-civic-50 font-semibold text-civic-800" : "text-slate-700 hover:bg-slate-100 hover:text-civic-700"}`}>
+                  className={`flex min-h-11 items-center rounded-lg px-3 transition-colors ${isCurrentSection ? "bg-civic-50 font-semibold text-civic-950" : "text-white hover:bg-civic-800 hover:text-white"}`}>
                   {message(locale, en, ta)}
                 </Link>
               );
             })}
           </nav>
-          <Suspense fallback={<nav aria-label={message(locale, "Language", "மொழி")} className="flex min-h-11 items-center gap-4 text-sm"><Link href="/" lang="en">English</Link><Link href="/ta" lang="ta">தமிழ்</Link></nav>}>
+          <Suspense fallback={<nav aria-label={message(locale, "Language", "மொழி")} className="flex min-h-11 items-center gap-4 text-sm text-white"><Link href="/" lang="en">English</Link><Link href="/ta" lang="ta">தமிழ்</Link></nav>}>
             <LanguageSwitcher locale={locale} />
           </Suspense>
         </div>

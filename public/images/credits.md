@@ -1,1 +1,7 @@
 [Building of Chennai Egmore Museum](https://commons.wikimedia.org/wiki/File:Building_of_Chennai_Egmore_Museum.jpg) by Thamizhpparithi Maari, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The distributed version is resized and recompressed, and the homepage crops the display.
+
+Life-event photographs below are resized and recompressed. The guide panels crop the display.
+
+- [College of Engineering, Guindy](https://commons.wikimedia.org/wiki/File:College_of_Engineering,_Gunndy,_Chennai,_India.jpg) by N. Vivekananthamoorthy, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [TIDEL Park, Chennai](https://commons.wikimedia.org/wiki/File:Tidel_park,_Chennai.jpg) by Shanmugamp7, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- [Residential buildings, Chennai](https://commons.wikimedia.org/wiki/File:Dlf_garden_city.jpg) by Ajayy99, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).

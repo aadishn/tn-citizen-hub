@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import LifeEventPhoto from "@/components/LifeEventPhoto";
 import ServiceCard from "@/components/ServiceCard";
 import SchemeCard from "@/components/SchemeCard";
 import { getLifeEvents, getServices, getSchemes, requireLocale } from "@/lib/localized-content";
@@ -31,8 +32,13 @@ export default async function LifeEventDetailPage({ params }: PageProps) {
           <li aria-hidden="true">/</li><li aria-current="page">{event.title}</li>
         </ol>
       </nav>
-      <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{event.title}</h1>
-      <p className="mt-4 max-w-3xl text-lg text-slate-600">{event.description}</p>
+      <div className="flex flex-wrap items-center gap-x-12 gap-y-5">
+        <div className="min-w-0 flex-[1_1_20rem]">
+          <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">{event.title}</h1>
+          <p className="mt-4 max-w-3xl text-lg text-slate-600">{event.description}</p>
+        </div>
+        <LifeEventPhoto slug={slug} locale={locale} />
+      </div>
       <section aria-labelledby="services-heading" className="mt-10">
         <h2 id="services-heading" className="mb-5 text-2xl font-semibold tracking-tight">{message(locale, "Services to explore", "தொடர்புடைய சேவைகள்")}</h2>
         {relatedServices.length > 0 ? <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">

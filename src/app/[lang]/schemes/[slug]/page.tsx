@@ -46,7 +46,7 @@ export default async function SchemeDetailPage({ params }: PageProps) {
           {scheme.documents.map((document) => <li key={document}>{document}</li>)}
         </ul> : <p className="mt-3 text-slate-600">{message(locale, "Check the official guidelines for the documents needed for your application.", "உங்கள் விண்ணப்பத்திற்குத் தேவையான ஆவணங்களை அதிகாரப்பூர்வ வழிகாட்டுதல்களில் சரிபார்க்கவும்.")}</p>}
       </section>
-      <OfficialPortal locale={locale} portal={scheme.officialPortal} reviewed={scheme.lastVerified} scheme />
+      <OfficialPortal locale={locale} portal={scheme.officialPortal} reviewed={scheme.lastVerified} sourceUrl={scheme.sourceUrl} scheme />
     </main>
   );
 }

@@ -4,17 +4,16 @@
     "slug": "first-graduate",
     "name": "First Graduate Tuition Fee Concession",
     "category": "Education",
-    "beneficiary": "Students",
+    "benefit": "Eligible engineering students admitted through TNEA counselling can receive a tuition fee concession.",
+    "beneficiary": "Engineering students",
     "eligibility": [
-      "First graduate in the family",
-      "Eligible engineering admission through counselling in a government, aided or self-financing engineering college, as covered by TNEA guidance",
-      "A brother or sister must not have already used the First Graduate Tuition Fee Concession for professional studies"
+      "The applicant must meet the first-graduate-in-the-family rule in the current TNEA instructions.",
+      "The engineering admission must be through the applicable single-window counselling route.",
+      "A sibling must not have already used this concession for professional studies."
     ],
-    "benefit": "Tuition fee concession for eligible students.",
     "documents": [
-      "First Graduate Certificate",
-      "Aadhaar",
-      "Admission Documents"
+      "Prescribed electronic First Graduate Certificate",
+      "Prescribed joint declaration"
     ],
     "keywords": [
       "first graduate",
@@ -22,23 +21,23 @@
       "tuition support"
     ],
     "officialPortal": {
-      "name": "Directorate of Technical Education — Engineering Schemes",
-      "url": "https://www.dte.tn.gov.in/schemes-engineering-students"
+      "name": "Directorate of Technical Education engineering schemes",
+      "url": "https://dte.tn.gov.in/schemes-engineering-students"
     },
-    "lastVerified": "2026-06-02",
-    "priority": "high"
+    "lastVerified": "2026-12-14",
+    "priority": "high",
+    "sourceUrl": "https://static.tneaonline.org/docs/11_FG_PMSS_2026.pdf"
   },
   {
     "id": "naan-mudhalvan",
     "slug": "naan-mudhalvan",
-    "name": "Naan Mudhalvan",
+    "name": "Tamil Nadu Skill Development (Naan Mudhalvan)",
     "category": "Skill Development",
-    "beneficiary": "Students & Youth",
+    "benefit": "Find industry-oriented training and internship or placement support by programme on the Tamil Nadu Skill Development portal.",
+    "beneficiary": "Students and candidates in eligible tracks",
     "eligibility": [
-      "Students",
-      "Young professionals"
+      "Course availability and entry requirements depend on the programme and institution. Check the relevant listing."
     ],
-    "benefit": "Career guidance, training and skill development opportunities.",
     "documents": [],
     "keywords": [
       "career guidance",
@@ -47,10 +46,10 @@
       "training"
     ],
     "officialPortal": {
-      "name": "Naan Mudhalvan",
-      "url": "https://naanmudhalvan.tn.gov.in"
+      "name": "Tamil Nadu Skill Development",
+      "url": "https://skilldevelopment.tn.gov.in/"
     },
-    "lastVerified": "2026-06-02",
+    "lastVerified": "2026-12-14",
     "priority": "high"
   },
   {
@@ -58,14 +57,15 @@
     "slug": "tamil-pudhalvan",
     "name": "Tamil Pudhalvan",
     "category": "Education",
-    "beneficiary": "Male Students",
+    "benefit": "₹1,000 per month in direct financial support for eligible higher-education students.",
+    "beneficiary": "Male students",
     "eligibility": [
-      "Eligible students who studied continuously from Classes 6 to 12 in government schools or government-aided Tamil-medium schools and are pursuing higher education"
+      "Male students in eligible higher-education programmes who studied continuously from Class 6 through Class 12 in government schools or government-aided Tamil-medium schools."
     ],
-    "benefit": "Financial assistance for continuing higher education.",
     "documents": [
-      "Educational Records",
-      "Aadhaar"
+      "School study certificate",
+      "Proof of higher-education admission",
+      "Aadhaar and bank passbook"
     ],
     "keywords": [
       "student assistance",
@@ -73,25 +73,27 @@
       "male students"
     ],
     "officialPortal": {
-      "name": "Tamil Pudhalvan",
-      "url": "https://www.tnsocialwelfare.tn.gov.in"
+      "name": "Tamil Nadu Institute of Labour Studies scheme guidance",
+      "url": "https://tils.tn.gov.in/schemes"
     },
-    "lastVerified": "2026-06-02",
-    "priority": "high"
+    "lastVerified": "2026-12-14",
+    "priority": "high",
+    "sourceUrl": "https://dte.tn.gov.in/tamil-pudhalvan"
   },
   {
     "id": "pudhumai-penn",
     "slug": "pudhumai-penn",
     "name": "Pudhumai Penn",
     "category": "Education",
-    "beneficiary": "Female Students",
+    "benefit": "₹1,000 per month in direct financial support for eligible higher-education students.",
+    "beneficiary": "Female students",
     "eligibility": [
-      "Eligible female students who studied continuously from Classes 6 to 12 in government schools or government-aided Tamil-medium schools and are pursuing higher education"
+      "Female students in eligible higher-education programmes who studied continuously from Class 6 through Class 12 in government schools or government-aided Tamil-medium schools."
     ],
-    "benefit": "Monthly financial support for higher education.",
     "documents": [
-      "Educational Records",
-      "Aadhaar"
+      "School study certificate",
+      "Proof of higher-education admission",
+      "Aadhaar and bank passbook"
     ],
     "keywords": [
       "female students",
@@ -99,37 +101,90 @@
       "higher education"
     ],
     "officialPortal": {
-      "name": "Pudhumai Penn",
-      "url": "https://penkalvi.tn.gov.in"
+      "name": "Tamil Nadu Institute of Labour Studies scheme guidance",
+      "url": "https://tils.tn.gov.in/schemes"
     },
-    "lastVerified": "2026-06-02",
-    "priority": "high"
+    "lastVerified": "2026-12-14",
+    "priority": "high",
+    "sourceUrl": "https://dte.tn.gov.in/pudhumai-penn-schemes"
   },
   {
     "id": "pm-kisan",
     "slug": "pm-kisan",
     "name": "PM-KISAN",
     "category": "Agriculture",
-    "beneficiary": "Farmers",
+    "benefit": "Eligible landholding farmer families receive ₹6,000 per year in three instalments. Registered beneficiaries must complete e-KYC.",
+    "beneficiary": "Landholding farmer families",
     "eligibility": [
-      "Eligible farmer families"
+      "The state verifies qualifying agricultural landholding records.",
+      "Scheme exclusions apply. Check the official eligibility rules for your household."
     ],
-    "benefit": "Direct income support to eligible farmers.",
-    "documents": [
-      "Aadhaar",
-      "Bank Account Details",
-      "Land Records"
-    ],
+    "documents": [],
     "keywords": [
       "farmer support",
       "agriculture subsidy",
       "income support"
     ],
     "officialPortal": {
-      "name": "PM-KISAN",
-      "url": "https://pmkisan.gov.in"
+      "name": "PM-KISAN official portal",
+      "url": "https://pmkisan.gov.in/"
     },
-    "lastVerified": "2026-06-02",
+    "lastVerified": "2026-12-14",
     "priority": "high"
+  },
+  {
+    "id": "adi-dravidar-post-matric",
+    "slug": "adi-dravidar-post-matric",
+    "name": "Adi Dravidar Post-Matric Scholarship",
+    "category": "Education",
+    "benefit": "Helps eligible Adi Dravidar students with education fees and academic expenses beyond Class 10.",
+    "beneficiary": "Adi Dravidar students",
+    "eligibility": [
+      "Study in a recognised course beyond Class 10 at an eligible institution.",
+      "Annual parent or guardian income must be ₹2.50 lakh or less."
+    ],
+    "documents": [
+      "Community and income certificates",
+      "Previous year marksheet",
+      "Certificate of study from the institution",
+      "Bank passbook copy and Aadhaar"
+    ],
+    "keywords": [
+      "post matric scholarship",
+      "SC scholarship",
+      "college scholarship"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu Directorate of Adi Dravidar Welfare",
+      "url": "https://tnadw.tn.gov.in/scholarships/postmatric/"
+    },
+    "lastVerified": "2026-12-14",
+    "priority": "medium"
+  },
+  {
+    "id": "pre-matric-scholarship",
+    "slug": "pre-matric-scholarship",
+    "name": "Pre-Matric Scholarship",
+    "category": "Education",
+    "benefit": "The Directorate of Adi Dravidar Welfare lists two components of scholarship support for students in recognised schools.",
+    "beneficiary": "Eligible school students",
+    "eligibility": [
+      "Component 1 covers Scheduled Caste students in Classes 9 and 10 with parent or guardian income of ₹2.50 lakh a year or less.",
+      "Component 2 covers students in Classes 1 to 10 whose parent works in an occupation listed as hazardous under the scheme. This component has no caste, religion or income test."
+    ],
+    "documents": [
+      "Income certificate for Component 1 or proof of parent’s occupation for Component 2"
+    ],
+    "keywords": [
+      "pre matric scholarship",
+      "school scholarship",
+      "SC school scholarship"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu Directorate of Adi Dravidar Welfare",
+      "url": "https://tnadw.tn.gov.in/scholarships/prematric"
+    },
+    "lastVerified": "2026-12-14",
+    "priority": "medium"
   }
 ]

@@ -102,6 +102,7 @@ export function validateContent(content) {
       for (const field of ["name", "category"]) text(record[field], `${path}.${field}`);
       for (const field of ["documents", "keywords"]) strings(record[field], `${path}.${field}`);
       portal(record.officialPortal, `${path}.officialPortal`);
+      if (Object.hasOwn(record, "sourceUrl")) httpsUrl(record.sourceUrl, `${path}.sourceUrl`);
       date(record.lastVerified, `${path}.lastVerified`);
       if (isText(record.category)) {
         const slug = record.category.toLowerCase().replace(/\s+/g, "-");
@@ -116,7 +117,6 @@ export function validateContent(content) {
 
   for (const { record, path } of services) {
     for (const field of ["department", "description"]) text(record[field], `${path}.${field}`);
-    if (Object.hasOwn(record, "sourceUrl")) httpsUrl(record.sourceUrl, `${path}.sourceUrl`);
     choice(record.routingType, ["national", "state", "district", "localBody"], `${path}.routingType`);
     choice(record.status, ["verified", "partial", "deprecated"], `${path}.status`);
   }

@@ -6,13 +6,16 @@
     "description": "Documents and benefits commonly required when joining college.",
     "services": [
       "income-certificate",
-      "community-certificate"
+      "community-certificate",
+      "nativity-certificate",
+      "first-graduate-certificate"
     ],
     "schemes": [
       "first-graduate",
       "naan-mudhalvan",
       "pudhumai-penn",
-      "tamil-pudhalvan"
+      "tamil-pudhalvan",
+      "adi-dravidar-post-matric"
     ]
   },
   {
@@ -22,7 +25,8 @@
     "description": "Essential documents and programs for entering the workforce.",
     "services": [
       "aadhaar-services",
-      "pan-card-services"
+      "pan-card-services",
+      "employment-exchange-registration"
     ],
     "schemes": [
       "naan-mudhalvan"
@@ -32,11 +36,13 @@
     "id": "buying-property",
     "slug": "buying-property",
     "title": "Buying Property",
-    "description": "Verify ownership and land records before purchase.",
+    "description": "Find land records, encumbrance information and patta transfer history to review before buying property.",
     "services": [
       "patta",
       "chitta",
-      "encumbrance-certificate"
+      "encumbrance-certificate",
+      "integrated-land-record",
+      "patta-transfer"
     ],
     "schemes": []
   }

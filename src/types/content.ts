@@ -39,6 +39,7 @@ export interface Scheme {
   };
   lastVerified: string;
   priority: "high" | "medium" | "low";
+  sourceUrl?: string;
 }
 
 export interface LifeEvent {

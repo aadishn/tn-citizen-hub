@@ -4,47 +4,44 @@
     "slug": "income-certificate",
     "name": "Income Certificate",
     "category": "Certificates",
-    "department": "Revenue Department",
+    "department": "Revenue Administration",
     "routingType": "state",
-    "description": "Official proof of annual family income.",
+    "description": "Use e-Sevai to find the Revenue Administration service for certifying income. Ask the centre which income evidence applies to your household.",
     "documents": [
-      "Aadhaar",
-      "Address Proof",
-      "Income Proof"
+      "Applicant photograph",
+      "Proof of address",
+      "Applicant self-declaration"
     ],
     "keywords": [
       "income proof",
       "family income"
     ],
     "officialPortal": {
-      "name": "TNeGA e-Sevai",
-      "url": "https://www.tnesevai.tn.gov.in"
+      "name": "Tamil Nadu e-Sevai service directory",
+      "url": "https://tnesevai.tn.gov.in/Pages/ServiceList.aspx"
     },
-    "lastVerified": "2026-06-02",
-    "status": "verified"
+    "lastVerified": "2026-12-14",
+    "status": "partial"
   },
   {
     "id": "community-certificate",
     "slug": "community-certificate",
     "name": "Community Certificate",
     "category": "Certificates",
-    "department": "Revenue Department",
+    "department": "Revenue Administration",
     "routingType": "state",
-    "description": "Certificate identifying community category.",
-    "documents": [
-      "Aadhaar",
-      "Address Proof"
-    ],
+    "description": "Find the Revenue Administration service for obtaining a community certificate. Confirm what family or community evidence applies to your case before you apply.",
+    "documents": [],
     "keywords": [
       "caste certificate",
       "community certificate"
     ],
     "officialPortal": {
-      "name": "TNeGA e-Sevai",
-      "url": "https://www.tnesevai.tn.gov.in"
+      "name": "Tamil Nadu e-Sevai service directory",
+      "url": "https://tnesevai.tn.gov.in/Pages/ServiceList.aspx"
     },
-    "lastVerified": "2026-06-02",
-    "status": "verified"
+    "lastVerified": "2026-12-14",
+    "status": "partial"
   },
   {
     "id": "property-tax",
@@ -53,20 +50,20 @@
     "category": "Taxes",
     "department": "Local Bodies",
     "routingType": "localBody",
-    "description": "Pay property tax online.",
+    "description": "Select your municipality or corporation in Urban ePay and enter your assessment number. Chennai properties use the Greater Chennai Corporation payment service.",
     "documents": [
-      "Property Assessment Number"
+      "Property assessment number from your bill"
     ],
     "keywords": [
       "house tax",
       "building tax"
     ],
     "officialPortal": {
-      "name": "TN Urban ePay",
-      "url": "https://tnurbanepay.tn.gov.in"
+      "name": "TN Urban ePay property tax",
+      "url": "https://tnurbanepay.tn.gov.in/PT_CPPaymentDetails.aspx"
     },
-    "lastVerified": "2026-06-02",
-    "status": "verified"
+    "lastVerified": "2026-12-14",
+    "status": "partial"
   },
   {
     "id": "aadhaar-services",
@@ -75,7 +72,7 @@
     "category": "Identity",
     "department": "Unique Identification Authority of India",
     "routingType": "national",
-    "description": "Find Aadhaar download, address and document update services through UIDAI. Available online options depend on the service you need.",
+    "description": "Use myAadhaar to download e-Aadhaar or find address and supporting-document update services. Check UIDAI’s instructions for the option you need.",
     "documents": [],
     "keywords": [
       "aadhaar",
@@ -88,9 +85,8 @@
       "name": "UIDAI myAadhaar",
       "url": "https://myaadhaar.uidai.gov.in/"
     },
-    "lastVerified": "2026-12-04",
-    "status": "partial",
-    "sourceUrl": "https://www.uidai.gov.in/en/aadhaar-online-services"
+    "lastVerified": "2026-12-14",
+    "status": "partial"
   },
   {
     "id": "pan-card-services",
@@ -99,7 +95,7 @@
     "category": "Identity",
     "department": "Income Tax Department",
     "routingType": "national",
-    "description": "Read the Income Tax Department’s guidance on getting an Instant e-PAN. This route is for eligible individuals who do not already have a PAN; check the official prerequisites before applying.",
+    "description": "Eligible adults who have never been allotted a PAN can request a free Instant e-PAN. The Income Tax Department’s current instructions require Aadhaar, an Aadhaar-linked mobile number and access to DigiLocker.",
     "documents": [],
     "keywords": [
       "pan",
@@ -109,12 +105,11 @@
       "first job"
     ],
     "officialPortal": {
-      "name": "Income Tax Department — Instant e-PAN",
+      "name": "Income Tax Department Instant e-PAN guidance",
       "url": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/instant-e-pan"
     },
-    "lastVerified": "2026-12-04",
-    "status": "partial",
-    "sourceUrl": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/instant-e-pan"
+    "lastVerified": "2026-12-14",
+    "status": "partial"
   },
   {
     "id": "patta",
@@ -123,7 +118,7 @@
     "category": "Land Records",
     "department": "Revenue and Disaster Management Department",
     "routingType": "state",
-    "description": "View and verify Patta records using the Tamil Nadu land records portal. Choose the relevant record service and location on the official portal.",
+    "description": "View or verify Patta on the Tamil Nadu land records portal. Choose the record option for the property’s location.",
     "documents": [],
     "keywords": [
       "patta",
@@ -132,12 +127,11 @@
       "buying property"
     ],
     "officialPortal": {
-      "name": "Tamil Nadu Land Records e-Services",
-      "url": "https://eservices.tn.gov.in/"
+      "name": "Official Tamil Nadu land records guidance",
+      "url": "https://tenkasi.nic.in/service/e-services-land-records/"
     },
-    "lastVerified": "2026-12-04",
-    "status": "partial",
-    "sourceUrl": "https://tenkasi.nic.in/service/e-services-land-records/"
+    "lastVerified": "2026-12-14",
+    "status": "partial"
   },
   {
     "id": "chitta",
@@ -146,7 +140,7 @@
     "category": "Land Records",
     "department": "Revenue and Disaster Management Department",
     "routingType": "state",
-    "description": "Find Chitta, FMB and other available land record extracts through Tamil Nadu e-Services. Confirm which extract is relevant to your property on the official portal.",
+    "description": "Find Chitta and Field Measurement Book (FMB) extracts. Tamil Nadu e-Services lists the available extracts for different record types and locations.",
     "documents": [],
     "keywords": [
       "chitta",
@@ -156,12 +150,12 @@
       "buying property"
     ],
     "officialPortal": {
-      "name": "Tamil Nadu Land Records e-Services",
-      "url": "https://eservices.tn.gov.in/"
+      "name": "Official Tamil Nadu land records guidance",
+      "url": "https://tenkasi.nic.in/service/e-services-land-records/"
     },
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-14",
     "status": "partial",
-    "sourceUrl": "https://tenkasi.nic.in/service/e-services-land-records/"
+    "sourceUrl": "https://tn.nic.in/news/additional-land-records-services-launch-by-honourable-minister-for-revenue-and-disaster-management-tamil-nadu/"
   },
   {
     "id": "encumbrance-certificate",
@@ -170,7 +164,7 @@
     "category": "Land Records",
     "department": "Registration Department",
     "routingType": "state",
-    "description": "Find encumbrance certificate and download services listed by Tamil Nadu e-Sevai. Check the official service instructions for the available application routes.",
+    "description": "Use TNREGINET to find encumbrance certificate services. Tamil Nadu e-Sevai also lists certificate issuance and download.",
     "documents": [],
     "keywords": [
       "encumbrance",
@@ -179,11 +173,253 @@
       "buying property"
     ],
     "officialPortal": {
-      "name": "Tamil Nadu e-Sevai Service Directory",
-      "url": "https://tnesevai.tn.gov.in/Pages/ServiceList.aspx"
+      "name": "Tamil Nadu Registration Department (TNREGINET)",
+      "url": "https://tnreginet.gov.in/portal/"
     },
-    "lastVerified": "2026-12-04",
+    "lastVerified": "2026-12-14",
     "status": "partial",
     "sourceUrl": "https://tnesevai.tn.gov.in/Pages/ServiceList.aspx"
+  },
+  {
+    "id": "nativity-certificate",
+    "slug": "nativity-certificate",
+    "name": "Nativity Certificate",
+    "category": "Certificates",
+    "department": "Revenue Administration",
+    "routingType": "state",
+    "description": "Find the Revenue Administration certificate that establishes nativity. Check the e-Sevai listing for the residence evidence required.",
+    "documents": [],
+    "keywords": [
+      "nativity",
+      "native place",
+      "residence evidence"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu e-Sevai service directory",
+      "url": "https://tnesevai.tn.gov.in/Pages/ServiceList.aspx"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "partial"
+  },
+  {
+    "id": "first-graduate-certificate",
+    "slug": "first-graduate-certificate",
+    "name": "First Graduate Certificate",
+    "category": "Certificates",
+    "department": "Revenue Administration",
+    "routingType": "state",
+    "description": "Find the Revenue Administration certificate required for the First Graduate Tuition Fee Concession under TNEA. Check the admissions instructions for the certificate format and separate joint declaration.",
+    "documents": [],
+    "keywords": [
+      "no graduate certificate",
+      "first graduate certificate",
+      "TNEA"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu e-Sevai service directory",
+      "url": "https://tnesevai.tn.gov.in/Pages/ServiceList.aspx"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "partial",
+    "sourceUrl": "https://static.tneaonline.org/docs/11_FG_PMSS_2026.pdf"
+  },
+  {
+    "id": "legal-heir-certificate",
+    "slug": "legal-heir-certificate",
+    "name": "Legal Heir Certificate",
+    "category": "Certificates",
+    "department": "Revenue Administration",
+    "routingType": "state",
+    "description": "Find the Revenue Administration service for a legal heir certificate after a family member’s death. Confirm the supporting documents for your circumstances with e-Sevai.",
+    "documents": [],
+    "keywords": [
+      "legal heir",
+      "family member death",
+      "heir certificate"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu e-Sevai service directory",
+      "url": "https://tnesevai.tn.gov.in/Pages/ServiceList.aspx"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "partial"
+  },
+  {
+    "id": "birth-certificate",
+    "slug": "birth-certificate",
+    "name": "Birth Certificate Download",
+    "category": "Certificates",
+    "department": "Directorate of Public Health and Preventive Medicine",
+    "routingType": "state",
+    "description": "Choose Birth under Certificate Download to find records registered from 2018. For an older or missing record, check the FAQ for the office responsible for the place where the birth occurred.",
+    "documents": [],
+    "keywords": [
+      "birth certificate",
+      "CRS",
+      "birth record"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu Civil Registration System",
+      "url": "https://crstn.org/birth_death_tn/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "verified",
+    "sourceUrl": "https://crstn.org/birth_death_tn/AboutUs/FAQ.pdf"
+  },
+  {
+    "id": "death-certificate",
+    "slug": "death-certificate",
+    "name": "Death Certificate Download",
+    "category": "Certificates",
+    "department": "Directorate of Public Health and Preventive Medicine",
+    "routingType": "state",
+    "description": "Choose Death under Certificate Download to find records registered from 2018. For an older or missing record, check the FAQ for the office responsible for the place where the death occurred.",
+    "documents": [],
+    "keywords": [
+      "death certificate",
+      "CRS",
+      "death record"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu Civil Registration System",
+      "url": "https://crstn.org/birth_death_tn/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "verified",
+    "sourceUrl": "https://crstn.org/birth_death_tn/AboutUs/FAQ.pdf"
+  },
+  {
+    "id": "smart-ration-card",
+    "slug": "smart-ration-card",
+    "name": "Smart Ration Card Services",
+    "category": "Food and Civil Supplies",
+    "department": "Civil Supplies and Consumer Protection Department",
+    "routingType": "state",
+    "description": "Use Tamil Nadu’s public distribution portal for new smart family cards and changes to an existing card. Choose the relevant card service to see its instructions.",
+    "documents": [],
+    "keywords": [
+      "ration card",
+      "smart card",
+      "family card",
+      "PDS"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nadu Public Distribution System",
+      "url": "https://www.tnpds.gov.in/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "partial",
+    "sourceUrl": "https://kancheepuram.nic.in/service/public-distribution-system-services/"
+  },
+  {
+    "id": "employment-exchange-registration",
+    "slug": "employment-exchange-registration",
+    "name": "Employment Exchange Registration",
+    "category": "Employment",
+    "department": "Department of Employment and Training",
+    "routingType": "state",
+    "description": "Register with the Tamil Nadu employment exchange or renew an existing registration. Use the same portal to update educational qualifications.",
+    "documents": [],
+    "keywords": [
+      "job seeker registration",
+      "employment exchange renewal",
+      "TN Velaivaaippu"
+    ],
+    "officialPortal": {
+      "name": "TN Employment and Training portal",
+      "url": "https://tnvelaivaaippu.gov.in/Empower/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "verified",
+    "sourceUrl": "https://kancheepuram.nic.in/service/employment-exchange-registration/"
+  },
+  {
+    "id": "voter-registration",
+    "slug": "voter-registration",
+    "name": "Voter Registration",
+    "category": "Identity",
+    "department": "Election Commission of India",
+    "routingType": "national",
+    "description": "Use Form 6 to apply for inclusion in the electoral roll as a new general voter. The Election Commission portal lists separate options for changes to an existing registration.",
+    "documents": [],
+    "keywords": [
+      "voter id",
+      "voter registration",
+      "form 6",
+      "electoral roll"
+    ],
+    "officialPortal": {
+      "name": "Election Commission Voters’ Service Portal",
+      "url": "https://voters.eci.gov.in/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "verified",
+    "sourceUrl": "https://voters.eci.gov.in/formspdf/Form_6_English.pdf"
+  },
+  {
+    "id": "patta-transfer",
+    "slug": "patta-transfer",
+    "name": "Patta Transfer History",
+    "category": "Land Records",
+    "department": "Revenue and Disaster Management Department",
+    "routingType": "state",
+    "description": "Use Tamil Nilam to look up past online patta transfers for a survey number. The history service covers private lands and includes transfers carried out online from 2016 onward.",
+    "documents": [],
+    "keywords": [
+      "patta name change",
+      "patta transfer history",
+      "land mutation records",
+      "Tamil Nilam"
+    ],
+    "officialPortal": {
+      "name": "Tamil Nilam citizen portal",
+      "url": "https://tamilnilam.tn.gov.in/citizen/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "partial",
+    "sourceUrl": "https://tn.nic.in/news/additional-land-records-services-launch-by-honourable-minister-for-revenue-and-disaster-management-tamil-nadu/"
+  },
+  {
+    "id": "integrated-land-record",
+    "slug": "integrated-land-record",
+    "name": "Integrated Land Record",
+    "category": "Land Records",
+    "department": "Revenue and Disaster Management Department",
+    "routingType": "state",
+    "description": "Find the Integrated Land Record in Tamil Nadu e-Services. It brings the record of rights, Chitta and the field measurement map into a single record.",
+    "documents": [],
+    "keywords": [
+      "integrated land record",
+      "ILR",
+      "record of rights",
+      "FMB map"
+    ],
+    "officialPortal": {
+      "name": "Official Tamil Nadu land records guidance",
+      "url": "https://tn.nic.in/news/additional-land-records-services-launch-by-honourable-minister-for-revenue-and-disaster-management-tamil-nadu/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "verified"
+  },
+  {
+    "id": "chennai-property-tax",
+    "slug": "chennai-property-tax",
+    "name": "Chennai Property Tax",
+    "category": "Taxes",
+    "department": "Greater Chennai Corporation",
+    "routingType": "localBody",
+    "description": "Find the property tax payment option on the Greater Chennai Corporation’s online payment page for properties within its limits.",
+    "documents": [],
+    "keywords": [
+      "Chennai property tax",
+      "GCC house tax",
+      "Chennai corporation tax"
+    ],
+    "officialPortal": {
+      "name": "Greater Chennai Corporation online payments",
+      "url": "https://chennaicorporation.gov.in/gcc/online-services/online-payment/"
+    },
+    "lastVerified": "2026-12-14",
+    "status": "verified"
   }
 ]

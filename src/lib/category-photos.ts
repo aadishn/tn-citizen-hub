@@ -8,7 +8,7 @@ interface CategoryPhoto {
   license: "public-domain" | "by-sa/3.0" | "by-sa/4.0";
 }
 
-export const categoryPhotos: Readonly<Partial<Record<string, CategoryPhoto>>> = {
+const photos = {
   certificates: {
     file: "madurai-collectorate",
     place: { en: "Madurai Collectorate", ta: "மதுரை மாவட்ட ஆட்சியர் அலுவலகம்" },
@@ -58,4 +58,10 @@ export const categoryPhotos: Readonly<Partial<Record<string, CategoryPhoto>>> = 
     author: "Arunpnair 787",
     license: "by-sa/4.0",
   },
+} satisfies Record<string, CategoryPhoto>;
+
+export const categoryPhotos: Readonly<Partial<Record<string, CategoryPhoto>>> = {
+  ...photos,
+  employment: photos["skill-development"],
+  "food-and-civil-supplies": photos.agriculture,
 };

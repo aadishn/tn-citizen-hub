@@ -52,7 +52,7 @@ export default async function HomePage({ params }: PageProps) {
         <div className="mb-8">
           <h2 className="text-3xl font-bold tracking-tight">{message(locale, "Browse the guide", "கண்டறியும் வழிகள்")}</h2>
         </div>
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {discoveryPaths.map(({ href, Icon, color, title, description }) => (
             <Link key={href} href={localizedHref(locale, href)} className={`rounded-xl border border-slate-200 border-t-4 p-5 transition hover:-translate-y-0.5 hover:shadow-md ${color}`}>
               <Icon className="mb-3" size={32} aria-hidden="true" />
@@ -60,6 +60,16 @@ export default async function HomePage({ params }: PageProps) {
               <p className="mt-2 leading-relaxed text-slate-600">{description}</p>
             </Link>
           ))}
+          <figure className="flex items-center overflow-hidden rounded-xl border border-civic-200 bg-[#08221b] lg:order-first">
+            <Image
+              src="/images/tnhub-portfolio-cover.jpg"
+              width={1400}
+              height={933}
+              sizes="(min-width: 1152px) 260px, (min-width: 1024px) 24vw, (min-width: 640px) 46vw, calc(100vw - 48px)"
+              className="h-auto w-full"
+              alt={message(locale, "TN Citizen Hub portfolio illustration with a green map of Tamil Nadu, location pins and paper sheets", "தமிழ்நாட்டின் பச்சை வரைபடம், இடக் குறியீடுகள் மற்றும் காகிதத் தாள்களுடன் தமிழ்நாடு குடிமக்கள் வழிகாட்டியின் படைப்பு")}
+            />
+          </figure>
         </div>
       </section>
       <StatsSection locale={locale} />

@@ -15,3 +15,7 @@ Category photographs are resized and recompressed, with display crops on the men
 - [NIT Tiruchirappalli](https://commons.wikimedia.org/wiki/File:National_Institute_of_Technology,_Trichy.jpg) by Aruna, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - [Vellore Institute of Technology](https://commons.wikimedia.org/wiki/File:Main_administrative_building,_Vellore_Institute_of_Technology.jpg) by Yogesh ny, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
 - [Paddy fields, Kanyakumari district](https://commons.wikimedia.org/wiki/File:Paddy_fields_at_Kanyakumari_district.jpg) by Arunpnair 787, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+## Project artwork
+
+- `tnhub-portfolio-cover.jpg` is the TN Citizen Hub project cover from [Aadish N’s portfolio](https://aadishn.github.io/#projects).
